@@ -35,8 +35,5 @@ ibabbi-*.tar
 npm-debug.log
 /assets/node_modules/
 
-# Database files
-*.db
-*.db-*
 
 .env
